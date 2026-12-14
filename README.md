@@ -2,7 +2,22 @@
 
 Implementation of the paper *"Centralized stacking ensemble and Federated Learning Models for Heart Disease Prediction with SHAP"* on the UCI Heart Disease dataset (920 records, 4 institutions, 13 features).
 
-The whole project lives in one notebook: [MAIN-HeartDisease_Stacking_Federated.ipynb](MAIN-HeartDisease_Stacking_Federated.ipynb).
+The project has two parts:
+- [MAIN-HeartDisease_Stacking_Federated.ipynb](MAIN-HeartDisease_Stacking_Federated.ipynb): the full notebook.
+- [app.py](app.py): a Streamlit web app with the same pipeline (tables, plots, SHAP and a prediction form).
+
+## Streamlit app
+
+Run it locally:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The UCI data files are included in [data/](data/), so the app needs no upload. The models train on first load (about a minute) and are then cached.
+
+To deploy on Streamlit Community Cloud, create a new app at https://share.streamlit.io, pick this repo, branch `main`, and main file `app.py`.
 
 ## Overview
 
@@ -34,7 +49,7 @@ Where the paper does not specify a detail, the notebook assumes the following:
 
 ## Data
 
-The dataset is not included in this repo. Download the [UCI Heart Disease dataset](https://archive.ics.uci.edu/dataset/45/heart+disease) and provide either the downloaded zip or these four files:
+The four `processed.*.data` files from the [UCI Heart Disease dataset](https://archive.ics.uci.edu/dataset/45/heart+disease) are included in [data/](data/) for the Streamlit app. For the notebook, provide either the downloaded zip or these four files:
 
 - `processed.cleveland.data`
 - `processed.hungarian.data`

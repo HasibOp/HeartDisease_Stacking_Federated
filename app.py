@@ -1,4 +1,4 @@
-﻿"""Streamlit app: Heart Disease Prediction - centralized stacking ensemble, federated MLP (FedAvg) and SHAP.
+"""Streamlit app: Heart Disease Prediction - centralized stacking ensemble, federated MLP (FedAvg) and SHAP.
 
 Re-implements the notebook MAIN-HeartDisease_Stacking_Federated.ipynb on the UCI Heart Disease data in ./data.
 """
